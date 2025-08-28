@@ -50,7 +50,6 @@ const styles = StyleSheet.create({
         paddingHorizontal: 12,
         margin: 12,
         height: 46,
-        // ✅ Border & shadow
         borderWidth: 1,
         borderColor: "#ddd",
         shadowColor: "#000",

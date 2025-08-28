@@ -4,7 +4,7 @@ import { NavigationContainer } from "@react-navigation/native";
 import PhotosListScreen from "../Screens/PhotosListScreen";
 import DisabledPhotosScreen from "../Screens/DisabledPhotosScreen";
 import { Text } from "react-native";
-import { Image, Ban } from "lucide-react-native"; // ✅ Lucide icons
+import { Image, Ban } from "lucide-react-native";
 
 const Tab = createBottomTabNavigator();
 
@@ -15,7 +15,7 @@ export const AppNavigator = () => {
                 screenOptions={{
                     headerShown: false,
                     tabBarShowLabel: true,
-                    tabBarActiveTintColor: "#007AFF", // iOS blue
+                    tabBarActiveTintColor: "#007AFF",
                     tabBarInactiveTintColor: "#8e8e93",
                     tabBarStyle: {
                         backgroundColor: "#fff",
@@ -23,8 +23,8 @@ export const AppNavigator = () => {
                         borderTopRightRadius: 16,
                         height: 65,
                         paddingBottom: 8,
-                        elevation: 4, // Android shadow
-                        shadowColor: "#000", // iOS shadow
+                        elevation: 4,
+                        shadowColor: "#000",
                         shadowOpacity: 0.05,
                         shadowRadius: 6,
                         shadowOffset: { width: 0, height: -2 },

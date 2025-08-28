@@ -35,7 +35,6 @@ const photosSlice = createSlice({
                 state.error = "Failed to fetch photos";
             })
 
-            // 🔹 Plain Actions
             .addCase(setLoading, (state, action) => {
                 state.loading = action.payload;
             })
